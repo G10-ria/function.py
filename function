@@ -1,0 +1,54 @@
+# python functions 
+def myname():
+    print("My name is Wanjiru")
+
+myname()#calling the functions(A function cannot run without calling it)
+
+def sum(a,b):
+    sum = a + b
+    return sum
+print(sum(10,20))#calling the function with arguments
+
+
+def myName(name,age):
+    print("My name is "+name+" and i am "+str(age)+" years old")#string concatenation(it is the process of joining two or more strings together)this method of string concatenation because it is not efficient and it is not easy to read. It is better to use f strings because they are more efficient and they are easier to read.why the +str(age) because age is an integer and we need to convert it to a string in order to concatenate it with the other strings.
+    print(f"My name is {name} and i am {age} years old")#f string : f string is a string literal that is prefixed with 'f' or 'F'. It is a way to format strings in Python. It allows you to embed expressions inside string literals, using curly braces {}. The expressions are evaluated at runtime and then formatted using the __format__ protocol. F strings are more efficient than other methods of string formatting because they are evaluated at runtime and they are easier to read because they are more concise and they are more readable.
+myName("Waiguru", 20)
+
+names = input("Enter your name: ")
+age = int(input("Enter your age: "))
+def greet(names, age):
+    print(f"Hello my name is {names},and im {age} and welcome to Python programming!")
+
+greet(names, age)
+
+#simple interest
+principle = float(input("Enter the principle: "))
+before_division_rate = int(input("Enter the rate: "))
+time = int(input("Enter the Years: "))
+
+after_division_rate = before_division_rate/100
+
+def simple_interest(principle,after_division_rate,time):
+    simple_interest = principle*after_division_rate*time
+    return simple_interest
+print("The simple interest is:",simple_interest(principle,after_division_rate,time))
+
+
+def myFunction(item):
+    for x in item:
+        print(x)
+        
+cars = ["Audi","Harrier","Alto","Probox"]
+myFunction(cars)
+
+def myFunction2(item):
+    for key,value in item.items():
+        print(key,value)
+
+student = {
+    "name": "John",
+    "age" : 20,
+    "ID" : 1234
+    }
+myFunction2(student)
