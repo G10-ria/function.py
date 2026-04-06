@@ -1,6 +1,6 @@
 # python functions 
 def myname():
-    print("My name is Wanjiru")
+    print("My name is Gloria")
 
 myname()#calling the functions(A function cannot run without calling it)
 
@@ -13,7 +13,7 @@ print(sum(10,20))#calling the function with arguments
 def myName(name,age):
     print("My name is "+name+" and i am "+str(age)+" years old")#string concatenation(it is the process of joining two or more strings together)this method of string concatenation because it is not efficient and it is not easy to read. It is better to use f strings because they are more efficient and they are easier to read.why the +str(age) because age is an integer and we need to convert it to a string in order to concatenate it with the other strings.
     print(f"My name is {name} and i am {age} years old")#f string : f string is a string literal that is prefixed with 'f' or 'F'. It is a way to format strings in Python. It allows you to embed expressions inside string literals, using curly braces {}. The expressions are evaluated at runtime and then formatted using the __format__ protocol. F strings are more efficient than other methods of string formatting because they are evaluated at runtime and they are easier to read because they are more concise and they are more readable.
-myName("Waiguru", 20)
+myName("Gloria", 20)
 
 names = input("Enter your name: ")
 age = int(input("Enter your age: "))
